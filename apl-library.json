@@ -1,20 +1,20 @@
 {
-  "name": "python_pgsql_parser",
-  "package": "python-pgsql-parser",
-  "version": "1.0.0",
-  "title": "مكتبة python_pgsql_parser — مكتبة pgsql_parser للغة APL للغة APL",
-  "description": "مكتبة pgsql_parser للغة APL. كلمات عربية للغة APL تلف حزمة pgsql_parser.",
-  "entry": "python_pgsql_parser_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-pgsql-parser"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_pgsql_parser"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_pgsql_parser"
+ "name": "python_pgsql_parser",
+ "package": "python-pgsql-parser",
+ "version": "1.0.0",
+ "title": "مكتبة python_pgsql_parser للغة APL",
+ "description": "مكتبة pgsql_parser للغة APL. كلمات عربية للغة APL تلف حزمة pgsql_parser.",
+ "entry": "python_pgsql_parser_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-pgsql-parser"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_pgsql_parser"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_pgsql_parser"
 }
