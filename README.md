@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة python_pgsql_parser للغة APL
 
 مكتبة pgsql_parser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pgsql_parser`.
